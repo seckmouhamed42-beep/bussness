@@ -1,0 +1,121 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+header {
+    width: 100%;
+    background-color: #0f4e4e;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 5px 7px 10px #68858d;
+    /* display: flex;
+    align-items: center; */
+    position: fixed;
+}
+
+.logo {
+    margin-right: 1000px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -40px;  
+    
+}
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 30px;
+    
+    padding: 8px 16px;
+    border: solid 1px rgb(7, 117, 145);
+    border-radius: 14px;
+    background: transparent;
+    margin-right: 30px;
+}
+.nav-links li a:hover {
+    background-color: #6d0568;
+    color: rgb(121, 99, 99);
+    transition: 0.3s;
+}
+ul{
+    margin-left: 260px;
+}
+
+.login-signup {
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    margin-top: -40px;
+    /* background-color: #ffffff; */
+    color: #053e4d;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    background-color: #ffffff;
+}
+
+.hero-text {
+    width: 50%;    
+}
+
+.small-title {
+    color: #4aa3a3;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.description {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #4aa3a3;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #3b8d8d;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.Produits{
+    background-color: #0f4e4e;
+}

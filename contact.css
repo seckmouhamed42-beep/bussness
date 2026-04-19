@@ -1,0 +1,143 @@
+header {
+    width: 100%;
+    background-image: url(background/Télécharger\ fond\ abstrait\ rouge\,\ noir\ et\ blanc\ gratuitement.jpg);
+    padding-bottom: 10px;
+    margin-bottom: 500px;
+    text-align: center;
+    color: white;
+    box-shadow: 5px 7px 10px #68858d;
+    /* display: flex;
+    align-items: center; */
+    position: fixed;
+}
+
+.logo {
+    margin-right: 900px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -40px;  
+    
+}
+.nav-links li a {
+    color: rgb(73, 62, 62);
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 30px;
+    
+    padding: 8px 16px;
+    border: solid 1px rgb(7, 117, 145);
+    border-radius: 14px;
+    background: transparent;
+    margin-right: 30px;
+}
+.nav-links li a:hover {
+    background-color: #6d0568;
+    color: rgb(121, 99, 99);
+    transition: 0.3s;
+}
+.login-signup {
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    margin-top: -40px;
+    /* background-color: #ffffff; */
+    color: #700722;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn {
+    display: inline-block;
+    background-color: #9c0404;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #3b8d8d;
+}
+body{
+    background-image: url(background/Textura\ grunge\ abstrata\ em\ preto\ e\ branco\ _\ Vetor\ Premium.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container{
+    width: 100%;
+    max-width: 400px;
+}
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+}
+.content{
+    width: 300px;
+    height: 320px;
+    background: transparent;
+    border: solid 2px #791616;
+    border-radius: 20px;
+    padding: 50px 40px;
+    margin-top: 100px;
+    
+}
+h1{
+    color: aliceblue;
+    width: 295px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 22px;
+    background: transparent;
+    border-radius: 10px;
+    padding: 10px ;
+}
+::placeholder{
+    color: #791616;
+    
+}
+.input-box{
+    position: relative;
+    width: 300px;
+    margin-top: 35px;
+}
+.input-box input{
+    width: 100%;
+    padding: 20px 10px 10px;
+    background: transparent;
+    border: none;
+    border-bottom: solid 2px #a70909;
+    outline: none;
+    font-size: 20px;
+    color: #791616;
+}
+input[type="submit"]{
+    border: 1px solid #791616;
+    background: #791616;
+    color: white;
+    font-size:25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0,5s;
+
+    
+}
+input[type="submit"]:hover{
+    background: rgb(196, 155, 155);
+    color: #a09191;
+}
